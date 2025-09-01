@@ -1,0 +1,29 @@
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 6rem;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #E6DACE;
+  }
+
+  .div1{
+    text-align: center;
+ 
+  }
+
+
+    .tit{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 30px;
+  }
+
+  .quadrado{
+    background-color:#0004f7ff ;
+    width: 20px;
+    height: 20px;
+  }

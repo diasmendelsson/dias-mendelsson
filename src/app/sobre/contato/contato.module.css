@@ -1,0 +1,204 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #E6DACE;
+  }
+
+  .tit{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 100px;
+    margin-bottom: 70px ;
+  }
+
+  .quadrado{
+    background-color:#0004f7ff;
+    width: 20px;
+    height: 20px;
+  }
+
+
+  .contato_form{
+    background-color: white;
+    height: 695px;
+    width: 679px;
+    box-shadow: -11.31px 11.31px 17px 0px rgba(7, 7, 6, 0.23);
+    display: flex;
+    justify-content: center;
+  }
+
+  .label_form{
+    display: flex;
+    width: 100%;
+    gap: 2rem;
+    
+  }
+
+  .label_form label{
+    display:flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-weight: bolder;
+    padding-top: 4rem;
+  }
+
+  .label_form input{
+    border: none;
+    border-bottom: 2px  solid ;
+    outline: none;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    width: 247px;
+    height: 40px;
+    padding-left: 15px;
+    font-weight: inherit;
+  }
+
+  .label_form input:hover{
+    border-bottom: 2px  solid #0004f7ff;
+  }
+
+  
+  .label_email{
+    display: flex;
+    width: 100%;
+    gap: 2rem;
+    
+  }
+
+  .label_email label{
+    display:flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-weight: bolder;
+    padding-top: 4rem;
+  }
+
+  .label_email input{
+    border: none;
+     border-bottom: 2px  solid ;
+    outline: none;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    width: 533px;
+    height: 40px;
+    padding-left: 15px;
+    font-weight: inherit;
+  }
+
+  .label_email input:hover{
+    border-bottom: 2px  solid #0004f7ff;
+  }
+
+  .label_mensagem{
+    display: flex;
+    width: 100%;
+    gap: 2rem;
+    
+  }
+
+  .label_mensagem label{
+    display:flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-weight: bolder;
+    padding-top: 4rem;
+  }
+
+  .label_mensagem textarea{
+    border: none;
+     border-bottom: 2px  solid ;
+    outline: none;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    width: 533px;
+    height: 100px;
+    padding-top: 10px;
+    padding-left: 15px;
+    resize: none;
+    font-weight: bolder;
+  }
+
+  .label_mensagem textarea:hover{
+    border-bottom: 2px  solid #0004f7ff;
+  }
+
+  .btn{
+    background-color:#0004f7ff;
+    width: 115px;
+    height: 35px;
+    border-radius: 25px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    border: 2px solid #0004f7ff;
+    transition: all 0.3s ease;
+    color: #ffffff;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+
+.btn:hover{
+    background-color: #ffffff;
+    color: black;
+    
+}
+
+@media (max-width: 700px) {
+  .label_form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+  }
+
+  .label_email{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    width: 100%;
+  }
+
+  .label_mensagem{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  
+  }
+
+  .contato_form{
+    display: flex;
+    flex-direction: column; 
+    padding: 50px;
+    justify-content: center;
+    width: 380px;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .label_form input{
+    width: 100%;
+  }
+
+  .label_email input{
+    width: 100%;
+  }
+  .label_mensagem textarea{
+    width: 100%;
+  }
+
+  .contato_form form{
+    margin-top: 0.5rem;
+  }
+}
