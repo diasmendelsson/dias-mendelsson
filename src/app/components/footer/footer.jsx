@@ -16,7 +16,7 @@ export default function Footer(){
             <div className={styles.tel}>
 
                 <p className={styles.tel_text}>Telefone</p>
-                <p>(67) 992514029</p>
+                <p>(17) 99671-6891</p>
 
             </div>
 
@@ -31,9 +31,9 @@ export default function Footer(){
 
             <p className={styles.tel_text}>Redes sociais</p>
 
-            <a href='#'><FaGithub /></a>
-            <a href='#'><FaLinkedinIn /></a>
-            <a href='#'><FaInstagram /></a>                
+            <a href="https://github.com/diasmendelsson"  target="_blank"><FaGithub /></a>
+            <a href="https://www.linkedin.com/in/mendelsson-dias/"  target="_blank"><FaLinkedinIn /></a>
+            <a href="https://www.instagram.com/diasmendelsson1/"  target="_blank"><FaInstagram /></a>                
             </div>
 
            </div>
